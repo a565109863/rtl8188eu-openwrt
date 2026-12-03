@@ -34,12 +34,12 @@ index 22088bc..5d2274e 100644
  #ifndef __DRV_CONF_H__
  #define __DRV_CONF_H__
 -#include "autoconf.h"
++#include <generated/autoconf.h>
 +#include "rtl_autoconf.h"
  #include "hal_ic_cfg.h"
-+#include <generated/autoconf.h>
- 
+
  #define CONFIG_RSSI_PRIORITY
- 
+
 diff --git a/include/linux/wireless.h b/include/linux/old_unused_rtl_wireless.h
 similarity index 100%
 rename from include/linux/wireless.h
@@ -48,6 +48,6 @@ diff --git a/include/autoconf.h b/include/rtl_autoconf.h
 similarity index 100%
 rename from include/autoconf.h
 rename to include/rtl_autoconf.h
--- 
+--
 2.25.1
 
