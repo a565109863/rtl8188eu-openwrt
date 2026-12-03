@@ -1,36 +1,23 @@
-# rtl8188eu
-RTL8188EU packages on OpenWRT
-Fork https://github.com/boxwoodt/rtl8188eu
-
-## 1.Copy to openwrt
-
-openwrt19.07
-
+<<<<<<< HEAD
+# rtl8188eu-for-openwrt
+rtl8188eu for openwrt
+=======
+# RTL8188eu kernel driver for OpenWRT
+## Patches
+### Generated with
 ```
-cp -rf rtl8188eu_1907 ../openwrt/package/kernel
-mv rtl8188eu_1907 rtl8188eu
-```
-
-openwrt23.05
-
-```
-cp -rf rtl8188eu_2305 ../openwrt/package/kernel
-mv rtl8188eu_2305 rtl8188eu
+git clone https://github.com/InfiRandia/rtl8188eu # a fork with openwrt and new kernel patches
+git checkout openwrt
+git format-patch main
 ```
 
-openwrt23.05.5
-
+## Add to OpenWRT repository
+### 1. Clone to openwrt repository
 ```
-cp -rf rtl8188eu_23055 ../openwrt/package/kernel
-mv rtl8188eu_23055 rtl8188eu
+cd "[PATHTO_OPENWRT_REPO]/package/kernel"
+git clone https://github.com/InfiRandia/rtl8188eu-openwrt.git rtl8188eu
 ```
 
-## 2.Selected
-
-kernel modules > wireless Drivers > kmod-rtl8188eu
-
-![](https://note.youdao.com/yws/api/personal/file/WEBff0a7e371a398263d50032eb5b0f3025?method=download&shareKey=e3dca0dbb226d2b1cc0ebd21a0c87b23)
-
-## 3.Test
-
-Tested only on the x86-64 usb wifi.
+### 2. Select driver in `make menuconfig`
+Kernel Modules > Wireless Drivers > kmod-rtl8188eu
+>>>>>>> 9f5bf5bf41e89e540452c1f7baf5aac8e6f1f40e
